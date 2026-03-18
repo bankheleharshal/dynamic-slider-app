@@ -1,0 +1,10 @@
+<h1>Edit Slider</h1>
+<form action="/edit_slider/<%= slider._id %>" method="POST" enctype="multipart/form-data">
+  <label>Title:</label>
+  <input type="text" name="sliderTitle" value="<%= slider.sliderTitle %>" required><br>
+  <label>Caption:</label>
+  <input type="text" name="sliderCaption" value="<%= slider.sliderCaption %>"><br>
+  <label>Image (optional):</label>
+  <input type="file" name="sliderImage"><br>
+  <button type="submit">Update Slider</button>
+</form>
